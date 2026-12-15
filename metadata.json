@@ -1,0 +1,6 @@
+{
+  "name": "East Delta University Student ID Generator",
+  "description": "Generate official East Delta University student ID cards with proof of current enrollment and download both sides as a print-ready PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
